@@ -33,7 +33,7 @@ Give your vocals a polished sound and explore new creative possibilities. This r
 | **Real-Time Processing** | Monitor processing during recording, depending on your setup |
 | **Creative Vocal Effects** | Explore distinctive tuned vocal sounds |
 
-*Features depend on the product edition and build.*
+*Features depend on the product edition and build*
 
 ## 📦 Download
 
