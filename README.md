@@ -21,7 +21,7 @@
 
 Give your vocals a polished sound and explore new creative possibilities. This repository is a download hub and information page for Antares Auto-Tune builds made available by the repository maintainer.
 
-## 🎛️ Features
+## 🎛️ Features:
 
 | Feature | Description |
 |:--|:--|
